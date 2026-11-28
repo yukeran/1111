@@ -1,1 +1,2 @@
 # 1111
+| 2026-11-10 | 余可然 | 目标导航与安全 | [PPT](./261110/余可然/2026.11.23_余可然_目标导航与安全pptx.pptx) | **AGENTSAFE: Benchmarking the Safety of Embodied Agents on Hazardous Instructions**<br>[Paper](./261110/余可然/2026-CVPR-AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions.pdf) · Code 未公开 | **TrajRAG: Retrieving Geometric-Semantic Experience for Zero-Shot Object**<br>[Paper](./261110/余可然/2026-CVPR-TrajRAG Retrieving Geometric-Semantic Experience for Zero-Shot Object.pdf) · Code 未公开 |
